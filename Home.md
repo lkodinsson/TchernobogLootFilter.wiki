@@ -1,6 +1,6 @@
 # Welcome to the TchernobogLootFilter wiki!
 
-This wiki will serve as a guide to building a filter profile. While the readme acts as a quick-reference for all configurable variables, they will all be explained in-depth in the wiki.
+This wiki will serve as a guide to building a filter profile. For a reference list of all configurable variables, [click here](https://github.com/lkodinsson/TchernobogLootFilter/wiki/Configurable-Variables).
 
 ## Getting Started
 
