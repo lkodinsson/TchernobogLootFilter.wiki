@@ -1,4 +1,4 @@
-Basically how this works is that, by default a profile that has a strictness setting:
+Basically how this works is by default a profile that has a strictness setting:
 
 ```
 strictness = 50
