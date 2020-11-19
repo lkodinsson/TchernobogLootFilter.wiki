@@ -42,3 +42,5 @@ to match whatever it is that you called your profile, such as:
 ```
 PROFILE = "NewProfile"
 ```
+
+The loot filter will look for a "NewProfile.ini" profile, then if that doesn't exist, it will look for a "NewProfile.txt" and use that.
