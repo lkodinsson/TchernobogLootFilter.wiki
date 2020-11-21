@@ -1,7 +1,7 @@
 | Variable Name     | Type    | Description                                                                         |
 |-------------------|---------|-------------------------------------------------------------------------------------|
 | strictness        | Number  | Degree of overall filter strictness, ranges from 0 to 100                           |
-| goldStrict        | Number  | Degree of filter strictness on gold, ranges from 0 to 100                           |
+| [goldStrict](https://github.com/lkodinsson/TchernobogLootFilter/wiki/Gold-Filtering) | Number | Degree of filter strictness on gold, ranges from 0 to 100 |
 | bookStrict        | Number  | Degree of filter strictness on books, ranges from 0 to 100                          |
 | scrollStrict      | Number  | Degree of filter strictness on scrolls, ranges from 0 to 100                        |
 | fixedLevel        | Number  | Forced character level, ranges from 0 to 60 (overrides automatic level scaling)     |
