@@ -4,7 +4,7 @@ Since it is tedious to pick up many small piles of gold, it may be better worth 
 goldLimit = 5000
 ```
 
-If you wanted the filter to filter gold based on your character level you will need to configure how strict you want the filter to be on gold. In the default profile this set to:
+If you wanted the filter to filter gold based on your character level you will need to configure how strict you want the filter to be on gold. This requires using the goldStrict variable. If you were to use the value set in the default profile:
 
 ```
 goldStrict = 30
