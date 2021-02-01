@@ -10,6 +10,9 @@
 | showNormal        | Boolean | Are normal items are allowed to be visible (does not force them to be visible)      |
 | showMagic         | Boolean | Are magic items are allowed to be visible (does not force them to be visible)       |
 | showRare          | Boolean | Are rare items are allowed to be visible (does not force them to be visible)        |
+| hideNormal        | Boolean | Are normal items hidden (can still be made forcibly visible)                        |
+| hideMagic         | Boolean | Are magic items hidden (can still be made forcibly visible)                         |
+| hideRare          | Boolean | Are rare items hidden (can still be made forcibly visible)                          |
 | filterEquipment   | Boolean | Is equipment filtered by level/strictness                                           |
 | filterGold        | Boolean | Is gold filtered by level/strictness                                                |
 | filterBooks       | Boolean | Are books filtered by level/strictness                                              |
