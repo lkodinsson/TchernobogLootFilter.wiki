@@ -12,7 +12,7 @@ Each base item's level in this context is its base level requirement (as if it w
 
 For example:
 
-A falchion has a base level of 5. As a normal item this gets multiplied by 4 to 20. When you become level 20 with a strictness of 0, all normal falchions will be filtered out. Magic falchions will become filtered when you hit level 35 (the multiplier is 7), and rare ones will become filtered when you hit level 50 (the multiplier is 10).
+A falchion has a base level of 5. As a normal item this gets multiplied by 4 to 20. When you become level 20, all normal falchions will be filtered out. Magic falchions will become filtered when you hit level 35 (the multiplier is 7), and rare ones will become filtered when you hit level 50 (the multiplier is 10).
 
 This is all well and good but we still have to introduce filter strictness. Basically, how it works is that if you set `strictness = 100` then that will be just enough to filter all items. It treats your player level as if it was a higher number. Since the highest base level of an item is 42 and the rare multiplier is 10, then at the maximum level of 60 with a strictness of 100, it is as if your player level is treated as being 420.
 
