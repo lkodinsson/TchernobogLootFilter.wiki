@@ -24,4 +24,4 @@ This means: if `Player Level * Level Multiplier >= Item Level * Rarity Multiplie
 
 Due to the immediately non-obvious value of strictness it is recommended to experiment until you find a value you like, or set some kind of benchmark. You can do this by deciding on a character level, an item, and a rarity, determining if those combinations of things make sense, then using that to set strictness.
 
-If you find that the strictness value you set with your benchmark does not provide a consistent experience then you may need to use the variable `scaleToLevel`. The use of which can be explained [here](https://github.com/lkodinsson/TchernobogLootFilter/wiki/Strictness-Scaling-to-Character-Level).
+If you find that the strictness value you set with your benchmark does not provide a consistent experience then you may need to use the variable `scaleToLevel`. The use of which is explained [here](https://github.com/lkodinsson/TchernobogLootFilter/wiki/Strictness-Scaling-to-Character-Level).
