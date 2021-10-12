@@ -22,6 +22,9 @@
 | alwaysHideType    | Table   | List of item types to always hide                                                   |
 | alwaysHideUnique  | Table   | List of unique items to always hide                                                 |
 | alwaysHideSet     | Table   | List of set items to always hide                                                    |
+| alwaysShowNormal  | Boolean | Are normal items always visible (priority over hide)                                |
+| alwaysShowMagic   | Boolean | Are magic items always visible (priority over hide)                                 |
+| alwaysShowRare    | Boolean | Are rare items always visible (priority over hide)                                  |
 | alwaysShow        | Table   | List of items to always show (priority over hide)                                   |
 | alwaysShowType    | Table   | List of item types to always show (priority over hide)                              |
 | alwaysShowUnique  | Table   | List of unique items to always show (priority over hide)                            |
